@@ -1,0 +1,56 @@
+# ─────────────────────────────────────────────────────────────
+#  SITE SETTINGS — your details used on every page.
+#  Edit the text after each colon. Keep the quotes.
+#  After you save (commit), the site updates in about a minute.
+# ─────────────────────────────────────────────────────────────
+
+name: "Suraj Singh"
+title_line: "Fintech Product Manager | Digital Lending | Embedded Finance | AI & API Integrations"
+location: "Bengaluru, India · IST (UTC+5:30)"
+
+# Browser tab and Google search result
+title: "Suraj Singh — Fintech Product Manager | Digital Lending"
+description: "Product manager building digital lending, embedded finance and API-first platforms. Case studies from M2P Fintech and FinBox. Book a call."
+
+# Contact
+email: "surajsingh7217@gmail.com"
+linkedin: "https://www.linkedin.com/in/surajsingh17/"
+resume: "/assets/Suraj_Singh_Resume.pdf"
+
+# Your booking link, for every "Book a call" and "Discuss a project" button.
+# Paste your Calendly or Cal.com link between the quotes, e.g.
+#   booking_url: "https://calendly.com/surajsingh/intro-call"
+# While it's empty, the buttons open an email to you instead.
+booking_url: ""
+
+# Menu at the top of every page (label and page address)
+navigation:
+  - label: "Work"
+    url: "/work/"
+  - label: "Work with me"
+    url: "/work-with-me/"
+  - label: "About"
+    url: "/about/"
+  - label: "Experience"
+    url: "/experience/"
+  - label: "Contact"
+    url: "/contact/"
+
+# ─────────────────────────────────────────────────────────────
+#  Technical settings — no need to change these.
+# ─────────────────────────────────────────────────────────────
+url: "https://surajships.github.io"
+baseurl: ""
+lang: "en-IN"
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+permalink: pretty
+plugins:
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - HOW-TO-EDIT.md
+  - Gemfile
+  - Gemfile.lock

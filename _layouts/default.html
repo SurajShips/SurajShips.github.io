@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- if page.url == "/" -%}
+    {%- assign page_title = site.title -%}
+  {%- else -%}
+    {%- capture page_title -%}{{ page.title }} — {{ site.name }}{%- endcapture -%}
+  {%- endif -%}
+  {%- assign page_description = page.description | default: site.description -%}
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_description | strip_html | strip }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_description | strip_html | strip }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.name }}, home">
+        <span class="monogram" aria-hidden="true">SS</span>
+        <span class="brand-name">{{ site.name }}</span>
+      </a>
+
+      <nav class="nav" aria-label="Main">
+        <ul>
+          {%- for item in site.navigation %}
+          <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url or page.section == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+          {%- endfor %}
+        </ul>
+        {% include book-button.html %}
+      </nav>
+
+      <details class="mobile-nav">
+        <summary aria-label="Open menu">Menu</summary>
+        <ul>
+          {%- for item in site.navigation %}
+          <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url or page.section == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+          {%- endfor %}
+          <li>{% include book-button.html %}</li>
+        </ul>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">{{ site.name }}</p>
+        <p class="muted">{{ site.title_line }}</p>
+        <p class="muted">{{ site.location }}</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:{{ site.email }}">Email</a></li>
+        <li><a href="{{ site.resume | relative_url }}">Resume (PDF)</a></li>
+        <li>{% include book-button.html style="secondary" %}</li>
+      </ul>
+    </div>
+    <div class="wrap">
+      <p class="muted small">© {{ site.time | date: "%Y" }} {{ site.name }}</p>
+    </div>
+  </footer>
+</body>
+</html>

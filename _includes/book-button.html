@@ -1,0 +1,15 @@
+{%- comment -%}
+  The "Book a call" button. Uses booking_url from _config.yml,
+  or opens an email when that is empty.
+  Usage: {% include book-button.html %}
+         {% include book-button.html label="Discuss a project" style="secondary" %}
+{%- endcomment -%}
+{%- assign label = include.label | default: "Book a call" -%}
+{%- if site.booking_url and site.booking_url != "" -%}
+  {%- assign href = site.booking_url -%}
+  {%- assign external = true -%}
+{%- else -%}
+  {%- capture href -%}mailto:{{ site.email }}?subject={{ label | uri_escape }}%20%E2%80%94%20via%20your%20website{%- endcapture -%}
+  {%- assign external = false -%}
+{%- endif -%}
+<a class="btn {% if include.style == 'secondary' %}btn-secondary{% else %}btn-primary{% endif %}" href="{{ href }}"{% if external %} target="_blank" rel="noopener"{% endif %}>{{ label }}</a>
