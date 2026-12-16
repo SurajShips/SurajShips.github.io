@@ -30,8 +30,8 @@ Sept 2021–Oct 2024 · Bengaluru
 {: .role-meta}
 
 - Embedded lending, digital credit journeys, multi-lender orchestration and funnel optimization
-- ₹15 Cr partner ARR · +20% approval rates · +17% disbursals
-- 12+ NBFCs and banks onboarded
+- 10+ bank and NBFC partners live on my journeys, disbursing ₹200 Cr+ a month
+- Approval rate from 18% to 25% with a multi-lender offer engine · ₹15 Cr partner ARR · +17% disbursals
 
 ### Business Development Manager · Pristyn Care
 {: .role-title}

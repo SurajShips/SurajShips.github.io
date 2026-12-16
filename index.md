@@ -6,18 +6,18 @@ title: "Home"
 headline: "Fintech Product Builder."
 subheadline: "I turn complex lending journeys and integrations into products that scale."
 
-intro: "I'm Suraj Singh, a product manager with 8 years across fintech, marketplaces and healthtech, including 5+ building fintech products. At M2P Fintech, I build microfinance loan origination, lending journeys and API orchestration. Before that, at FinBox, I built embedded lending journeys and a multi-lender offer engine that added ₹15 Cr in partner ARR. I work with founders and teams on lending products and API-first platforms."
+intro: "I'm Suraj Singh, a product manager with 8 years across fintech, marketplaces and healthtech, including 5+ building lending products. I build B2B lending journeys that leading banks, NBFCs and consumer platforms embed in their own products, across personal, business, MSME, auto and microfinance loans. Every journey starts with the target segment: I research the borrower persona and define the problem statement first, then design onboarding, underwriting and disbursal to remove friction and lift conversion. At FinBox, an embedded lending platform now backed by a Series B round, 10+ partners went live on my journeys, disbursing ₹200 Cr+ a month, and my multi-lender offer engine raised approval rates from 18% to 25%."
 
 # The four big numbers
 stats:
+  - figure: "₹200 Cr+"
+    label: "Monthly disbursals through journeys I built"
+  - figure: "10+"
+    label: "Bank and NBFC partners live on my journeys"
+  - figure: "18% → 25%"
+    label: "Approval rate with the multi-lender offer engine"
   - figure: "₹15 Cr"
     label: "Partner ARR added"
-  - figure: "+20%"
-    label: "Loan approval rates"
-  - figure: "100K+"
-    label: "Monthly applications through partner platforms"
-  - figure: "15+"
-    label: "Third-party integrations shipped"
 
 # The two case study cards
 featured:
@@ -27,7 +27,7 @@ featured:
     url: "/work/m2p-microfinance-los/"
   - title: "Multi-lender orchestration"
     company: "FinBox"
-    summary: "A real-time offer engine and embedded credit journeys that raised approval rates by 20% and disbursals by 17%."
+    summary: "Embedded personal and business loan journeys live with 10+ bank and NBFC partners, disbursing ₹200 Cr+ a month, with approval rates up from 18% to 25%."
     url: "/work/finbox-multi-lender-orchestration/"
 
 quote: "Good product management starts with understanding the problem, not jumping straight to a solution. A successful product sits at the intersection of three things: solving a real customer problem, creating sustainable business value, and building something that can scale."

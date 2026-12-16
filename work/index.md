@@ -17,7 +17,7 @@ description: "Case studies in digital lending, embedded finance and API orchestr
   <a class="card" href="{{ '/work/finbox-multi-lender-orchestration/' | relative_url }}">
     <p class="card-meta">FinBox · Associate Product Manager · Sept 2021–Oct 2024</p>
     <h3>One integration, many lenders: building embedded lending at scale</h3>
-    <p>A real-time multi-lender offer engine and embedded credit journeys that added ₹15 Cr in partner ARR, raised approvals by 20% and disbursals by 17%.</p>
+    <p>Embedded credit journeys live with 10+ bank and NBFC partners, disbursing ₹200 Cr+ a month. A real-time multi-lender offer engine raised approval rates from 18% to 25% and added ₹15 Cr in partner ARR.</p>
     <span class="card-link">Read the case study →</span>
   </a>
 </div>

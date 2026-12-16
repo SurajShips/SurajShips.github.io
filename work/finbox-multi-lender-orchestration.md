@@ -3,30 +3,30 @@
 layout: case-study
 title: "Multi-lender orchestration — FinBox"
 heading: "One integration, many lenders: building embedded lending at scale"
-description: "How I built a real-time multi-lender offer engine and embedded credit journeys at FinBox, adding ₹15 Cr in partner ARR."
+description: "How I built embedded lending journeys at FinBox, live with 10+ bank and NBFC partners, disbursing ₹200 Cr+ a month, with approvals up from 18% to 25%."
 company: "FinBox"
 role: "Associate Product Manager"
 dates: "Sept 2021–Oct 2024"
 stats:
+  - figure: "₹200 Cr+"
+    label: "monthly disbursals through my journeys"
+  - figure: "10+"
+    label: "bank and NBFC partners live"
+  - figure: "18% → 25%"
+    label: "approval rate with the offer engine"
   - figure: "₹15 Cr"
     label: "partner ARR added"
-  - figure: "+20%"
-    label: "approval rates"
-  - figure: "+17%"
-    label: "disbursals"
-  - figure: "100K+"
-    label: "monthly applications processed by enterprise partners"
 next_url: "/work/m2p-microfinance-los/"
 next_label: "← Previous case study"
 ---
 
 ## The problem
 
-Lending partners needed a scalable way to distribute loan products, improve customer conversion, and connect with multiple lenders through one unified architecture instead of separate integrations for each.
+Banks, NBFCs and consumer platforms needed a scalable way to distribute loan products, improve customer conversion, and connect with multiple lenders through one unified architecture instead of separate integrations for each.
 
 ## My role
 
-I owned digital credit journeys and multi-lender orchestration, from discovery and PRDs through funnel optimization, partner onboarding and go-to-market.
+I owned digital credit journeys and multi-lender orchestration, from discovery and PRDs through funnel optimization, partner onboarding and go-to-market. Before building each journey, I researched the target borrower segment and defined the problem statement, then designed the journey to maximize conversion for that segment.
 
 ## What I built
 
@@ -42,8 +42,10 @@ I focused on building a unified, API-driven multi-lender architecture with real-
 
 ## Results
 
+- 10+ bank and NBFC partners live on my journeys, disbursing ₹200 Cr+ a month
+- Approval rate raised from 18% to 25% with the multi-lender offer engine
 - ₹15 Cr in partner ARR added
-- 20% increase in approval rates and 17% increase in disbursals
+- 17% increase in disbursals
 - 15% improvement in verification success rate
 - 100K+ applications a month processed by enterprise partners
 

@@ -17,7 +17,9 @@ My journey into product management started with a curiosity to go beyond identif
 
 ## Building in fintech
 
-In 2021 I joined FinBox, where I spent three years building embedded lending: digital credit journeys, a multi-lender offer engine, and the partner ecosystem around them. Today, at M2P Fintech, I build microfinance loan origination, lending journeys and API orchestration that support 20K+ applications a month.
+In 2021 I joined FinBox, where I spent three years building embedded lending: digital credit journeys, a multi-lender offer engine, and the partner ecosystem around them. Today, at M2P Fintech, I build loan origination and lending journeys across personal, auto, MSME and microfinance loans, backed by API orchestration across 15+ providers.
+
+Across both, my approach is the same: before building any journey, I research the target borrower segment and define the problem statement, then design the journey so that as many of the right borrowers as possible get through it.
 
 ## How I think about building products
 
