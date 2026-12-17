@@ -2,7 +2,8 @@
 layout: default
 ---
 <section class="hero">
-  <div class="wrap">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
     <p class="eyebrow">{{ site.name }} · {{ site.location | split: " · " | first }}</p>
     <h1>{{ page.headline }}</h1>
     <p class="lede">{{ page.subheadline }}</p>
@@ -11,6 +12,11 @@ layout: default
       {% include book-button.html %}
       <a class="text-link" href="{{ '/work/' | relative_url }}">See my work →</a>
     </div>
+    </div>
+    <figure class="hero-visual">
+      {% include lending-flow.svg %}
+      <figcaption>The lending stack I build: origination, integrations and servicing.</figcaption>
+    </figure>
   </div>
 </section>
 

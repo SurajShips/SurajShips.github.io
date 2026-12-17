@@ -1,0 +1,61 @@
+<svg class="flow-diagram" viewBox="0 0 480 540" role="img" aria-labelledby="flow-title flow-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="flow-title">How a digital loan flows</title>
+  <desc id="flow-desc">A borrower applies through a partner app. The loan origination system handles onboarding, KYC, underwriting and multi-lender offers, calling third-party APIs for credit bureau, KYC, bank statements, e-sign and e-mandate. After disbursal, the loan management system handles repayments, collections and servicing.</desc>
+  <defs>
+    <marker id="fd-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="fd-arrowhead" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
+
+  <!-- Borrower -->
+  <rect class="fd-pill" x="50" y="8" width="200" height="40" rx="20"/>
+  <text class="fd-label" x="150" y="33" text-anchor="middle">Borrower · partner app</text>
+  <path class="fd-line" d="M150 48V74" marker-end="url(#fd-arrow)"/>
+
+  <!-- LOS -->
+  <rect class="fd-box fd-box-accent" x="16" y="78" width="268" height="262" rx="14"/>
+  <text class="fd-title" x="34" y="106">Loan Origination</text>
+  <text class="fd-tag" x="266" y="106" text-anchor="end">LOS</text>
+
+  <rect class="fd-step" x="34" y="122" width="232" height="40" rx="9"/>
+  <text class="fd-num" x="50" y="147">1</text><text class="fd-label" x="68" y="147">Onboarding</text>
+  <rect class="fd-step" x="34" y="174" width="232" height="40" rx="9"/>
+  <text class="fd-num" x="50" y="199">2</text><text class="fd-label" x="68" y="199">KYC &amp; verification</text>
+  <rect class="fd-step" x="34" y="226" width="232" height="40" rx="9"/>
+  <text class="fd-num" x="50" y="251">3</text><text class="fd-label" x="68" y="251">Underwriting &amp; decision</text>
+  <rect class="fd-step fd-step-strong" x="34" y="278" width="232" height="40" rx="9"/>
+  <text class="fd-num" x="50" y="303">4</text><text class="fd-label fd-strong" x="68" y="303">Multi-lender offers</text>
+
+  <!-- Third-party APIs -->
+  <text class="fd-title" x="398" y="106" text-anchor="middle">Third-party APIs</text>
+  <rect class="fd-chip" x="326" y="122" width="144" height="34" rx="8"/><text class="fd-small" x="398" y="144" text-anchor="middle">Credit bureau</text>
+  <rect class="fd-chip" x="326" y="166" width="144" height="34" rx="8"/><text class="fd-small" x="398" y="188" text-anchor="middle">KYC · CKYC</text>
+  <rect class="fd-chip" x="326" y="210" width="144" height="34" rx="8"/><text class="fd-small" x="398" y="232" text-anchor="middle">Bank statements</text>
+  <rect class="fd-chip" x="326" y="254" width="144" height="34" rx="8"/><text class="fd-small" x="398" y="276" text-anchor="middle">e-Sign</text>
+  <rect class="fd-chip" x="326" y="298" width="144" height="34" rx="8"/><text class="fd-small" x="398" y="320" text-anchor="middle">e-Mandate</text>
+
+  <g class="fd-flow">
+    <path d="M266 194H326"/>
+    <path d="M266 194C296 194 296 139 326 139"/>
+    <path d="M266 246C296 246 296 227 326 227"/>
+    <path d="M266 298C296 298 296 271 326 271"/>
+    <path d="M266 298C296 298 296 315 326 315"/>
+  </g>
+  <text class="fd-tiny" x="390" y="358" text-anchor="end">orchestrated, with fallbacks</text>
+
+  <!-- Disbursal -->
+  <path class="fd-line fd-line-accent" d="M150 340V396" marker-end="url(#fd-arrow)"/>
+  <text class="fd-small fd-strong" x="164" y="373">Disbursal</text>
+
+  <!-- LMS -->
+  <rect class="fd-box" x="16" y="400" width="268" height="124" rx="14"/>
+  <text class="fd-title" x="34" y="428">Loan Management</text>
+  <text class="fd-tag" x="266" y="428" text-anchor="end">LMS</text>
+  <rect class="fd-step" x="34" y="444" width="72" height="62" rx="9"/><text class="fd-small" x="70" y="480" text-anchor="middle">Repay</text>
+  <rect class="fd-step" x="114" y="444" width="72" height="62" rx="9"/><text class="fd-small" x="150" y="480" text-anchor="middle">Collect</text>
+  <rect class="fd-step" x="194" y="444" width="72" height="62" rx="9"/><text class="fd-small" x="230" y="480" text-anchor="middle">Service</text>
+
+  <!-- e-Mandate feeds repayments -->
+  <path class="fd-line fd-dashed" d="M398 332V475H284" marker-end="url(#fd-arrow)"/>
+  <text class="fd-tiny" x="390" y="468" text-anchor="end">auto-debit</text>
+</svg>
