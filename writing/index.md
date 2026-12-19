@@ -1,6 +1,7 @@
 ---
 # WRITING PAGE — lists every note in the _posts folder, newest first.
 layout: page
+published: false   # change to true (or delete this line) to show it
 title: "Writing"
 eyebrow: "Writing"
 heading: "Notes on building lending products"

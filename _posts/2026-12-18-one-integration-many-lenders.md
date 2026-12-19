@@ -1,5 +1,6 @@
 ---
 # A WRITING NOTE. The file name sets the date: YYYY-MM-DD-short-title.md
+published: false   # change to true (or delete this line) to show it
 title: "One integration, many lenders: what I learned building a multi-lender offer engine"
 summary: "What changes when partners plug into one platform instead of integrating lender by lender, and why approvals went up."
 read_time: "3 min read"

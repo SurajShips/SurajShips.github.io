@@ -64,6 +64,8 @@ I began my career in business development…
 
 **Add a testimonial.** Open `_data/testimonials.yml` and follow the example in the file. The "What people say" section appears on the home page as soon as there is one quote. Use real quotes only, with permission.
 
+**Show the Writing section.** It's hidden for now. To turn it on: in `writing/index.md` and in each note in `_posts`, delete the `published: false` line; then in `_config.yml` add a menu item under `navigation` (label "Writing", url "/writing/"). Only notes without `published: false` appear.
+
 **Write a new note.** In the `_posts` folder, use **Add file → Create new file** and name it with the date first, like `2027-01-15-my-title.md`. Copy the top block from an existing note (title, summary, read_time), then write the note below it. It appears on the Writing page and, if it's one of the latest two, on the home page.
 
 ## If something breaks

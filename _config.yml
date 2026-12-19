@@ -33,8 +33,6 @@ navigation:
     url: "/about/"
   - label: "Experience"
     url: "/experience/"
-  - label: "Writing"
-    url: "/writing/"
   - label: "Contact"
     url: "/contact/"
 

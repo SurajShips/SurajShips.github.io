@@ -1,5 +1,6 @@
 ---
 # A WRITING NOTE. The file name sets the date: YYYY-MM-DD-short-title.md
+published: false   # change to true (or delete this line) to show it
 title: "Start with the borrower, not the journey"
 summary: "Why I research the borrower persona and write the problem statement before designing a single screen of a lending journey."
 read_time: "3 min read"
