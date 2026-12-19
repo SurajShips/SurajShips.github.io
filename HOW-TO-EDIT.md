@@ -19,10 +19,14 @@ To check progress, open the **Actions** tab: a green tick means the update is li
 | --- | --- |
 | Your name, title line, email, LinkedIn, location, Google title/description, menu | `_config.yml` |
 | Your booking link (Calendly) for every "Book a call" button | `_config.yml` → `booking_url` |
-| Home page: headline, intro, the four big numbers, featured cards, quote | `index.md` |
+| Home page: headline, intro, the four big numbers, featured cards (and their tags), "What I work on" chips, quote | `index.md` |
+| Testimonials on the home page | `_data/testimonials.yml` |
+| Writing notes | the `_posts` folder (one file per note) |
 | Work page: the list of case studies | `work/index.md` |
 | Case study 1 (M2P) | `work/m2p-microfinance-los.md` |
 | Case study 2 (FinBox) | `work/finbox-multi-lender-orchestration.md` |
+| Case study "At a glance" box and tags | the `snapshot:` and `tags:` lines at the top of each case study file |
+| Case study diagrams | `_includes/visuals/mfi-journey.html` and `_includes/visuals/multi-lender.html` |
 | Services | `work-with-me.md` |
 | About story | `about.md` |
 | Career timeline, skills, education | `experience.md` |
@@ -57,6 +61,10 @@ I began my career in business development…
 **Replace your resume.** Open the `assets` folder, click **Add file → Upload files**, and upload your new PDF named exactly `Suraj_Singh_Resume.pdf`. It replaces the old one. Remove your phone number first, since the file is public.
 
 **Add a third case study.** Copy `work/m2p-microfinance-los.md` (open it, click the copy-raw button, then in the `work` folder use **Add file → Create new file**), name it something like `work/new-project.md`, and change the text. Then add a card for it in `work/index.md`, copying one of the existing `<a class="card" …>…</a>` blocks.
+
+**Add a testimonial.** Open `_data/testimonials.yml` and follow the example in the file. The "What people say" section appears on the home page as soon as there is one quote. Use real quotes only, with permission.
+
+**Write a new note.** In the `_posts` folder, use **Add file → Create new file** and name it with the date first, like `2027-01-15-my-title.md`. Copy the top block from an existing note (title, summary, read_time), then write the note below it. It appears on the Writing page and, if it's one of the latest two, on the home page.
 
 ## If something breaks
 

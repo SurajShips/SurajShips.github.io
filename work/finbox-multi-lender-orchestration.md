@@ -7,6 +7,17 @@ description: "How I built embedded lending journeys at FinBox, live with 10+ ban
 company: "FinBox"
 role: "Associate Product Manager"
 dates: "Sept 2021–Oct 2024"
+tags: ["Embedded lending", "Multi-lender orchestration", "Personal & business loans", "Funnel optimization"]
+# The "At a glance" box: one or two lines each
+snapshot:
+  - label: "Problem"
+    text: "Lending partners needed one scalable way to reach many lenders, instead of a separate integration for each."
+  - label: "My role"
+    text: "Owned digital credit journeys and multi-lender orchestration, from discovery and PRDs to partner go-to-market."
+  - label: "Key decision"
+    text: "A unified, API-driven architecture with real-time offers, so every partner plugs in once and reaches every lender."
+  - label: "Outcome"
+    text: "10+ partners live, ₹200 Cr+ disbursed a month, approvals up from 18% to 25%, ₹15 Cr partner ARR."
 stats:
   - figure: "₹200 Cr+"
     label: "monthly disbursals through my journeys"
@@ -35,6 +46,8 @@ I owned digital credit journeys and multi-lender orchestration, from discovery a
 - The embedded lending architecture that partners plug into
 - Funnel optimization using SQL dashboards, API analytics and A/B tests on KYC and documentation flows
 - Partner onboarding and go-to-market execution, bringing 12+ NBFCs and banks onto the platform
+
+{% include visuals/multi-lender.html %}
 
 ## Key decision
 

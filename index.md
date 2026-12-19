@@ -25,10 +25,23 @@ featured:
     company: "M2P Fintech"
     summary: "A mobile-first loan origination system that digitized onboarding, underwriting and disbursal across 20+ rural branches, lifting field productivity by 60%."
     url: "/work/m2p-microfinance-los/"
+    tags: ["Microfinance", "LOS", "15+ integrations"]
   - title: "Multi-lender orchestration"
     company: "FinBox"
     summary: "Embedded personal and business loan journeys live with 10+ bank and NBFC partners, disbursing ₹200 Cr+ a month, with approval rates up from 18% to 25%."
     url: "/work/finbox-multi-lender-orchestration/"
+    tags: ["Embedded lending", "Offer engine", "10+ partners"]
+
+# "What I work on" — groups of short skill chips
+focus:
+  - group: "Loan products"
+    items: ["Personal", "Business", "MSME", "Auto", "Microfinance"]
+  - group: "Platforms"
+    items: ["Loan origination (LOS)", "Loan management (LMS)", "Embedded lending", "Multi-lender offer engines"]
+  - group: "Integrations"
+    items: ["Credit bureau", "KYC · CKYC", "Bank statements", "e-Sign", "e-Mandate", "Asset validation"]
+  - group: "Product craft"
+    items: ["Persona research", "PRDs", "SQL & funnel analytics", "A/B testing", "Partner go-to-market"]
 
 quote: "Good product management starts with understanding the problem, not jumping straight to a solution. A successful product sits at the intersection of three things: solving a real customer problem, creating sustainable business value, and building something that can scale."
 

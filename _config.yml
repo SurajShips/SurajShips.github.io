@@ -33,6 +33,8 @@ navigation:
     url: "/about/"
   - label: "Experience"
     url: "/experience/"
+  - label: "Writing"
+    url: "/writing/"
   - label: "Contact"
     url: "/contact/"
 
@@ -47,6 +49,14 @@ kramdown:
   input: GFM
   hard_wrap: false
 permalink: pretty
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      permalink: "/writing/:title/"
+      section: "/writing/"
 plugins:
   - jekyll-sitemap
 exclude:

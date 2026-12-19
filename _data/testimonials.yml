@@ -1,0 +1,13 @@
+# TESTIMONIALS — short quotes from people you've worked with.
+# The "What people say" section on the home page appears only once
+# there is at least one quote here. Use real quotes only (for example,
+# LinkedIn recommendations), with the person's permission.
+#
+# To add one, delete the [] on the last line and copy this pattern
+# (keep the two-space indents and the quotes):
+#
+# - quote: "Suraj turned a messy lending flow into something partners loved."
+#   name: "Full Name"
+#   role: "Head of Product, Company"
+#
+[]

@@ -8,7 +8,21 @@ section: /work/
       <p class="eyebrow"><a href="{{ '/work/' | relative_url }}">Work</a> / {{ page.company }}</p>
       <h1>{{ page.heading | default: page.title }}</h1>
       <p class="meta">{{ page.company }} · {{ page.role }} · {{ page.dates }}</p>
+      {%- if page.tags %}
+      <ul class="tags">{% for tag in page.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+      {%- endif %}
     </header>
+
+    {%- if page.snapshot %}
+    <section class="snapshot" aria-label="Case study at a glance">
+      <p class="snapshot-title">At a glance</p>
+      <dl>
+        {%- for item in page.snapshot %}
+        <div><dt>{{ item.label }}</dt><dd>{{ item.text }}</dd></div>
+        {%- endfor %}
+      </dl>
+    </section>
+    {%- endif %}
   </div>
 
   <div class="wrap">

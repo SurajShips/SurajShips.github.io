@@ -7,6 +7,17 @@ description: "How I built a mobile-first microfinance loan origination system at
 company: "M2P Fintech"
 role: "Product Manager"
 dates: "Nov 2024–present"
+tags: ["Microfinance", "Loan origination (LOS)", "API orchestration", "Mobile-first"]
+# The "At a glance" box: one or two lines each
+snapshot:
+  - label: "Problem"
+    text: "Microfinance loans moved through manual steps and hand-offs, slowing every loan and stretching field teams."
+  - label: "My role"
+    text: "Product owner for the microfinance LOS, its journeys and 15+ integrations, working with engineering, risk, ops and compliance."
+  - label: "Key decision"
+    text: "One mobile-first, end-to-end workflow built around how field teams actually work in rural branches."
+  - label: "Outcome"
+    text: "20K+ applications a month across 20+ branches, with field productivity up 60%."
 stats:
   - figure: "20K+"
     label: "monthly applications supported"
@@ -34,6 +45,8 @@ I own the microfinance Loan Origination System (LOS): lending journeys, API orch
 - Streamlined onboarding, underwriting and disbursal workflows
 - Digitization across rural branches
 - End-to-end lending journeys and the platform integrations behind them, with 15+ third-party providers across bureau, KYC, mandate verification, e-sign, asset validation and verification services
+
+{% include visuals/mfi-journey.html %}
 
 ## Key decision
 
